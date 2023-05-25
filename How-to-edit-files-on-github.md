@@ -4,7 +4,7 @@ View the file you want to edit (as explained above).
 
 > 👉 **Click on the pen icon** on the top right of the file pane (shortcut `E`) to open the editor.
 >
-> ![editor icon](./howto-01-pen.png)
+> ![image](https://github.com/a-cosmology-group/acg/assets/1444241/e079b969-051e-40fa-ba9f-02ecadc2147e)
 
 ### Step 2: Edit the file
 
@@ -16,7 +16,7 @@ You can preview your changes in the `Preview` tab at the top of the editing pane
 
 > 👉 **Edit the file in the text box** (or in your own plain text editor).
 >
-> ![edit pane](./howto-02-edit.png)
+> ![image](https://github.com/a-cosmology-group/acg/assets/1444241/59c113b6-3e71-4068-8eb2-eb5f4feb4000)
 >
 **Tips:**
 
@@ -38,7 +38,7 @@ When you are done editing:
 >
 > 👉 **Click on `Propose changes`.
 >
-> ![commit dialog](./howto-03-commit.png)
+> ![image](https://github.com/a-cosmology-group/acg/assets/1444241/e91d9b48-b86a-419b-8b95-79ee52c21dee)
 
 **Tip:** Commit *often*! It is *much* easier to review a series of small changes that
 are all realted to ONE thing, rather than a large commit that is all over the
@@ -50,4 +50,4 @@ On the "Pull request" page that opens, the title you entered is copied in the Ti
 
 > 👉 Click on `Create pull request`
 >
-> ![pull request page](./howto-04-pull.png)
+> ![image](https://github.com/a-cosmology-group/acg/assets/1444241/d30770d4-ee5b-4dbb-8f32-806e51b70b0f)
