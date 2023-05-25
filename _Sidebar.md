@@ -1,3 +1,8 @@
-Home Page
+### Home
 
-The CMB temperature as a Function of Redshift
+### **Contributing**
+
+- [How to edit files on github](./How-to-edit-files-on-github)
+- [Review a pull request](./Review-a-pull-request)
+- [Comment on a pull request](./Comment-on-a-pull-request)
+
