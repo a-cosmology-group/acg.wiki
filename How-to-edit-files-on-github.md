@@ -1,11 +1,3 @@
-## View files
-
-Go to https://github.com/a-cosmology-group/acg. This is the main page, like the "top folder" for a project. Below the file listing, the `README.md` file is displayed. For navigating, a repository is the same as a directory structure. You can also click on any link in the file content to open the destination, whether it is another file in the repo, or an external link.
-
-> 👉 **Click on directories or files to open them**
-
-## Edit files
-
 ### Step 1: Open the file
 
 View the file you want to edit (as explained above).
@@ -59,29 +51,3 @@ On the "Pull request" page that opens, the title you entered is copied in the Ti
 > 👉 Click on `Create pull request`
 >
 > ![pull request page](./howto-04-pull.png)
-
-## Review pull request (proposed change)
-
-All proposed changes in github will appear under the [Pull requests](https://github.com/a-cosmology-group/acg/pulls) tab. From there you can click on any pull request, review the changes, comment on them etc. You can view all the file modifications involved, under the `Files changed` tab.
-
-> 👉 Click on any pull request to view changes, discuss or comment.
-
-## Comment on pull request (proposed change)
-
-At the bottom of the pull request page, there is a comment box for general discussion. The owner of the request will get notified of any new comment. If you have a comment about a *specific* change, it is best to comment precisely on that modification:
-
-> 👉 Under the `Files changed` tab, click the blue `+`, as you move your mouse over the first column of text, to add a comment specific to that line.
-
-## Just do it
-
-If you want to suggest something, say removing a sentence, then just do it, commit, and create the pull request as explained above. Any ensuing discussion about this change can then happen in the pull request page, before the change is "approved" (merged in).
-
-Don't worry, deleted content is *not* erased until the pull request is approved. In fact, it is *never deleted*: it is preserved in the [commit history!](https://github.com/a-cosmology-group/acg/commits/). Consequently, please refrain from adding any sensitive information such as passwords (!) in the files. You can't remove it from the repository history afterwards (well you can if absolutely necessary, but it is difficult).
-
-## Submit an issue
-
-If you want to point out an issue with the repository content, but not clear in the required modification or how to edit the files accordingly, then please submit an [Issue](https://github.com/a-cosmology-group/acg/issues) to describe the problem and discuss it. This ensures that the issue is not forgotten down the line. Avoid adding discussion comments *inside* the file itself, which is reserved for content only.
-
-## Discuss
-
-For more general discussions not tied to a particular issue or proposed change, use [Dicussions](https://github.com/a-cosmology-group/acg/discussions).
