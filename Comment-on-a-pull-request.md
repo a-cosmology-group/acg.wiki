@@ -1,0 +1,3 @@
+At the bottom of the pull request page, there is a comment box for general discussion. The owner of the request will get notified of any new comment. If you have a comment about a *specific* change, it is best to comment precisely on that modification:
+
+> 👉 Under the `Files changed` tab, click the blue `+`, as you move your mouse over the first column of text, to add a comment specific to that line.
