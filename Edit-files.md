@@ -1,4 +1,4 @@
-## Edit files directly on github
+## Directly on github
 
 ### Step 1: Open the file
 
