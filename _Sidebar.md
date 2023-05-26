@@ -1,6 +1,6 @@
 ### [[Home]]
 
-### **Contributing**
+### **Howto**
 - [[Edit files]]
 - [[Submit an issue]]
 - [[Review a pull request]]
