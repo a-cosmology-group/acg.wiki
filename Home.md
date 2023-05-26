@@ -1,6 +1,6 @@
 ## Contributing
 
-- [[How to edit files on github]]
+- [[Edit files]]
 - [[Submit an issue]]
 - [[Review a pull request]]
 - [[Comment on a pull request]]
