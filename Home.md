@@ -1,4 +1,4 @@
-## Contributing
+## Howto
 
 - [[Edit files]]
 - [[Submit an issue]]
