@@ -1,3 +1,5 @@
+## Edit files directly on github
+
 ### Step 1: Open the file
 
 View the file you want to edit (as explained above).
