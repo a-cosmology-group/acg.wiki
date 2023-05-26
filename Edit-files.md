@@ -53,3 +53,5 @@ On the "Pull request" page that opens, the title you entered is copied in the Ti
 > 👉 Click on `Create pull request`
 >
 > ![image](https://github.com/a-cosmology-group/acg/assets/1444241/d30770d4-ee5b-4dbb-8f32-806e51b70b0f)
+
+## On a local clone
